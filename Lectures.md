@@ -1,5 +1,4 @@
-### Summarizing Java features using AttendanceManagement System
-
+### AttendanceManagement
 - The `AttendanceManagememt.java` maintains a list of students and teachers and
 can be compiled and run directly from the `java/attendance` directory as follow:
 ```
